@@ -124,7 +124,7 @@ main {
 /* Color scheme cards */
 .color-palette {
     display: grid;
-    grid-template-columns: repeat(5, 1fr);
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
     gap: 1rem;
 
     div p {
@@ -134,13 +134,12 @@ main {
         padding: 0.5rem;
         background-color: var(--text-color);
         color: var(--primary-color);
-        min-height: 4rem;
-        min-width: 8rem;
+        min-height: 4.5rem;
     }
 
     i {
         color: rgb(80, 80, 80);
-        line-break: break-all;
+        line-break: auto;
     }
 }
 
@@ -268,7 +267,6 @@ footer {
     color: var(--text-color);
     text-align: center;
     padding: 2rem;
-    margin-top: 2rem;
 }
 
 footer p {
