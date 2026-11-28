@@ -1,0 +1,20 @@
+:root {
+    --primary-color: #1b2a4a;
+    --bg-color: #e2e8f0;
+    --accent-color: #1b2a4a;
+    --btn-color: #1b2a4a;
+    --hover-color: #2b4170;
+    --text-color: #fff;
+    --label-text: #1d4ed8;
+    --text-font: "Roboto", sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--text-font);
+}

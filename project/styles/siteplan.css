@@ -3,9 +3,12 @@
     --bg-color: #343E4B;
     --accent-color: #E85F5C;
     --text-color: #FFFFFF;
-    --alt-text-color: #B2D8C0;
-    --text-font: "Roboto", sans-serif;
-    --border: 1px solid #000;
+    --hl-color: #B2D8C0;
+    --title-font: "BBH Bogle", sans-serif;
+    --main-font: "Roboto", sans-serif;
+    --border: 1px solid rgb(0 0 0 / 0.3);
+    --line-height: 1.5rem;
+    --shadow: 1px 5px 10px rgba(0, 0, 0, 0.5);
 }
 
 * {
@@ -22,30 +25,35 @@ header {
     color: var(--text-color);
     justify-content: left;
     align-items: center;
+    box-shadow: var(--shadow);
 }
 
 header img {
     margin-left: 1rem;
     padding: 0.5rem;
-    ;
     width: 100px;
     height: auto;
 }
 
 .header-text {
     padding: 1.5rem 1rem;
+    font-family: var(--title-font);
+    font-weight: 400;
+    letter-spacing: 11px;
 
     p {
-        color: var(--alt-text-color);
+        color: var(--hl-color);
+        letter-spacing: 2px;
     }
 }
 
 
 /* Body section of the site plan webpage */
 body {
-    font-family: var(--text-font);
+    font-family: var(--main-font);
     background-color: var(--bg-color);
     color: var(--text-color);
+    line-height: var(--line-height);
 }
 
 main {
@@ -64,6 +72,9 @@ main {
     text-underline-offset: 0.5rem;
     text-decoration-color: var(--accent-color);
     margin-bottom: 1rem;
+    font-family: var(--title-font);
+    font-weight: 400;
+    letter-spacing: 2px;
 }
 
 /* Spacing per section */
@@ -82,12 +93,12 @@ main {
 }
 
 .audhesive-text {
-    color: var(--alt-text-color);
+    color: lightgrey;
 }
 
-.highlight {
+.hl-domain {
     font-size: 0.9rem;
-    background-color: var(--alt-text-color);
+    background-color: var(--hl-color);
     color: var(--primary-color);
     font-family: 'Courier New', Courier, monospace;
     font-weight: 700;
@@ -99,11 +110,132 @@ main {
     margin-left: 1.5rem;
 }
 
+/* Site purpose list */
+.scenarios-scn {
+    li {
+        list-style-type: square;
+    }
+
+    li::marker {
+        color: var(--hl-color)
+    }
+}
+
 /* Color scheme cards */
 .color-palette {
     display: grid;
     grid-template-columns: repeat(5, 1fr);
+    gap: 1rem;
+
+    div p {
+        border: var(--border);
+        border-top: none;
+        border-radius: 0 0 5px 5px;
+        padding: 0.5rem;
+        background-color: var(--text-color);
+        color: var(--primary-color);
+        min-height: 4rem;
+        min-width: 8rem;
+    }
+
+    i {
+        color: rgb(80, 80, 80);
+        line-break: break-all;
+    }
+}
+
+.primary,
+.secondary,
+.accent,
+.text,
+.highlight {
+    padding: 2rem;
     border: var(--border);
+    border-radius: 5px 5px 0 0;
+}
+
+.primary {
+    background-color: var(--primary-color);
+}
+
+.secondary {
+    background-color: var(--bg-color);
+}
+
+.accent {
+    background-color: var(--accent-color);
+}
+
+.text {
+    background-color: var(--text-color);
+}
+
+.highlight {
+    background-color: var(--hl-color);
+}
+
+/* Typography section */
+.typo-title {
+    border: var(--border);
+    border-radius: 5px 5px 0 0;
+    background-color: var(--text-color);
+    color: var(--primary-color);
+
+    strong {
+        font-family: var(--title-font);
+        font-weight: 400;
+        letter-spacing: 2px;
+    }
+}
+
+.typo-main {
+    border: var(--border);
+    border-top: none;
+    border-radius: 0 0 5px 5px;
+    background-color: var(--text-color);
+    color: var(--primary-color);
+}
+
+.typo-title,
+.typo-main {
+    padding: 1rem;
+
+    strong {
+        font-size: 1.5rem;
+        background-color: var(--hl-color);
+        border-radius: 3px;
+        padding: 0.2rem 0.4rem;
+    }
+
+    span {
+        display: block;
+        color: rgb(80, 80, 80);
+        margin-top: 1rem;
+    }
+}
+
+/* Wireframe section */
+.wireframes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-items: center;
+    box-shadow: var(--shadow);
+    padding: 1rem;
+    border-radius: 5px;
+}
+
+.wf-desktop h3,
+.wf-mobile h3 {
+    font-family: var(--title-font);
+    font-weight: 400;
+    margin-top: 1rem;
+    margin-bottom: 0.5rem;
+    font-size: 1.5rem;
+    background-color: var(--hl-color);
+    border-radius: 3px;
+    color: var(--primary-color);
+    padding: 0.5rem 1rem;
+    text-align: center;
 }
 
 .wf-desktop img {
@@ -127,4 +259,17 @@ main {
     max-width: 400px;
     height: auto;
     margin: 0;
+}
+
+/* Footer section */
+footer {
+    background-color: var(--primary-color);
+    color: var(--text-color);
+    text-align: center;
+    padding: 2rem;
+    margin-top: 2rem;
+}
+
+footer p {
+    margin: 0.25rem 0;
 }
