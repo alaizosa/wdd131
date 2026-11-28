@@ -1,0 +1,130 @@
+:root {
+    --primary-color: #1D1E2C;
+    --bg-color: #343E4B;
+    --accent-color: #E85F5C;
+    --text-color: #FFFFFF;
+    --alt-text-color: #B2D8C0;
+    --text-font: "Roboto", sans-serif;
+    --border: 1px solid #000;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* Header section of site plan webpage */
+header {
+    display: flex;
+    background-color: var(--primary-color);
+    color: var(--text-color);
+    justify-content: left;
+    align-items: center;
+}
+
+header img {
+    margin-left: 1rem;
+    padding: 0.5rem;
+    ;
+    width: 100px;
+    height: auto;
+}
+
+.header-text {
+    padding: 1.5rem 1rem;
+
+    p {
+        color: var(--alt-text-color);
+    }
+}
+
+
+/* Body section of the site plan webpage */
+body {
+    font-family: var(--text-font);
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+main {
+    padding: 1.5rem;
+}
+
+/* Subheading text underline */
+.name-scn h2,
+.purpose-scn h2,
+.scenarios-scn h2,
+.schema-scn h2,
+.typo-scn h2,
+.wireframe-scn h2 {
+    color: var(--text-color);
+    text-decoration: underline;
+    text-underline-offset: 0.5rem;
+    text-decoration-color: var(--accent-color);
+    margin-bottom: 1rem;
+}
+
+/* Spacing per section */
+.name-scn,
+.purpose-scn,
+.scenarios-scn,
+.schema-scn,
+.typo-scn,
+.wireframe-scn {
+    margin: 0 0 2rem 0;
+}
+
+/* Possible domain text highlight and spacing */
+.domain-text {
+    margin: 1rem 0 2rem;
+}
+
+.audhesive-text {
+    color: var(--alt-text-color);
+}
+
+.highlight {
+    font-size: 0.9rem;
+    background-color: var(--alt-text-color);
+    color: var(--primary-color);
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 700;
+    border-radius: 3px;
+    padding: 0.2rem 0.5rem;
+}
+
+.scenarios-scn li {
+    margin-left: 1.5rem;
+}
+
+/* Color scheme cards */
+.color-palette {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    border: var(--border);
+}
+
+.wf-desktop img {
+    display: block;
+    max-width: 100%;
+    width: 540px;
+    height: auto;
+    border: 2px solid #7C9082;
+}
+
+.stacked-imgs {
+    display: inline-block;
+    border: 2px solid #7C9082;
+    overflow: hidden;
+    max-width: 100%;
+}
+
+.stacked-imgs img {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    margin: 0;
+}
