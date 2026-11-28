@@ -222,6 +222,7 @@ main {
     box-shadow: var(--shadow);
     padding: 1rem;
     border-radius: 5px;
+    gap: 1rem;
 }
 
 .wf-desktop h3,
