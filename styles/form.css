@@ -6,7 +6,7 @@
     --btn-color: #1b2a4a;
     --hover-color: #495b80;
     --text-color: #18181b;
-    --label-text: #4c5668;
+    --label-text: #201dba;
     --text-font: "Roboto", sans-serif;
 }
 
@@ -116,26 +116,19 @@ fieldset {
 }
 
 /* Overall star rating */
-.rating {
-    display: flex;
-    justify-content: space-between;
-    text-align: center;
-}
-
 .rating label {
     display: flex;
-    flex-direction: column-reverse;
     align-items: center;
-    gap: 0.35rem;
+    gap: 0.5rem;
     font-weight: 500;
-    font-size: 1.1rem;
+    font-size: 1.5rem;
     color: var(--accent-color);
     cursor: pointer;
 }
 
 .rating input[type="radio"] {
-    width: 1.15rem;
-    height: 1.15rem;
+    width: 1rem;
+    height: 1rem;
     accent-color: var(--accent-color);
     cursor: pointer;
 }
@@ -237,4 +230,39 @@ main a:hover {
     font-weight: 700;
     font-size: 1.2rem;
     color: var(--label-text);
+}
+
+
+/* Responsive design for larger screens */
+@media screen and (min-width: 600px) {
+    header h1 {
+        font-size: 2rem;
+    }
+
+    main {
+        margin: 2.5rem auto;
+        padding: 2rem 2.5rem;
+    }
+
+    .features {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .rating {
+        display: flex;
+        justify-content: space-between;
+
+        label {
+            align-items: center;
+            flex-direction: column-reverse;
+            font-size: 1.2rem;
+            gap: 0;
+        }
+    }
+
+    .rating input[type="radio"] {
+        width: 13px;
+        height: auto;
+    }
 }
