@@ -1,11 +1,12 @@
 :root {
     --primary-color: #1b2a4a;
-    --bg-color: #e2e8f0;
+    --bg-color: #fff;
+    --form-color: #e2e8f0;
     --accent-color: #1b2a4a;
     --btn-color: #1b2a4a;
-    --hover-color: #2b4170;
-    --text-color: #fff;
-    --label-text: #1d4ed8;
+    --hover-color: #495b80;
+    --text-color: #18181b;
+    --label-text: #4c5668;
     --text-font: "Roboto", sans-serif;
 }
 
@@ -17,4 +18,219 @@
 
 body {
     font-family: var(--text-font);
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.5;
+}
+
+header,
+footer {
+    background-color: var(--primary-color);
+    color: #fff;
+    text-align: center;
+    padding: 1.25rem 1rem;
+}
+
+header h1 {
+    font-size: 1.75rem;
+}
+
+footer p {
+    font-size: 0.9rem;
+    margin: 0.25rem 0;
+}
+
+main {
+    width: 90%;
+    max-width: 500px;
+    margin: 1.5rem auto;
+    padding: 1.5rem;
+    background-color: var(--form-color);
+    border-radius: 8px;
+    border: 1px solid rgb(0 0 0 / 0.1);
+    box-shadow: 0 12px 24px #0f172a33;
+}
+
+/* General layout of the form */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.15rem;
+}
+
+label,
+legend {
+    font-weight: 700;
+    color: var(--text-color);
+    display: block;
+    font-size: 0.95rem;
+}
+
+legend {
+    margin-bottom: 0.5rem;
+}
+
+span,
+legend i {
+    font-weight: 400;
+    font-size: 0.85rem;
+    color: var(--label-text);
+}
+
+legend i {
+    display: block;
+}
+
+select,
+input[type="date"],
+input[type="text"],
+textarea {
+    display: block;
+    width: 100%;
+    margin-top: 0.35rem;
+    padding: 0.65rem 0.75rem;
+    border: 1px solid #94a3b8;
+    border-radius: 5px;
+    font-family: var(--text-font);
+    font-size: 1rem;
+    background-color: #ffffff;
+    color: #0f172a;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+select:focus,
+input[type="date"]:focus,
+input[type="text"]:focus,
+textarea:focus {
+    outline: none;
+    border-color: var(--label-text);
+    box-shadow: 0 0 0 2px var(--label-text);
+}
+
+textarea {
+    min-height: 100px;
+}
+
+/* Fieldsets */
+fieldset {
+    border: none;
+    padding: 0;
+}
+
+/* Overall star rating */
+.rating {
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.rating label {
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    gap: 0.35rem;
+    font-weight: 500;
+    font-size: 1.1rem;
+    color: var(--accent-color);
+    cursor: pointer;
+}
+
+.rating input[type="radio"] {
+    width: 1.15rem;
+    height: 1.15rem;
+    accent-color: var(--accent-color);
+    cursor: pointer;
+}
+
+/* Useful features checkboxes */
+.features {
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+}
+
+.features label {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-weight: 500;
+    color: #1e293b;
+    cursor: pointer;
+}
+
+.features input[type="checkbox"] {
+    width: 1.15rem;
+    height: 1.15rem;
+    accent-color: var(--accent-color);
+    cursor: pointer;
+}
+
+/* Post review button */
+input[type="submit"] {
+    width: 100%;
+    padding: 0.85rem;
+    margin-top: 0.5rem;
+    background-color: var(--btn-color);
+    color: #fff;
+    font-family: var(--text-font);
+    font-size: 1.1rem;
+    font-weight: 700;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+input[type="submit"]:hover,
+input[type="submit"]:focus {
+    background-color: var(--hover-color);
+}
+
+footer span {
+    color: #fff;
+}
+
+#lastModified {
+    color: #b2bed4;
+}
+
+
+
+
+
+/* Confirmation page (review.html) */
+main h2 {
+    color: var(--primary-color);
+    margin-bottom: 0.75rem;
+}
+
+main p {
+    margin-bottom: 0.75rem;
+    font-size: 1rem;
+}
+
+main a {
+    display: inline-block;
+    margin-top: 0.75rem;
+    padding: 0.65rem 1.1rem;
+    background-color: var(--btn-color);
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 5px;
+}
+
+main a:hover {
+    background-color: var(--hover-color);
+    transition: background-color 0.3s ease;
+}
+
+.second-line {
+    font-weight: 500;
+}
+
+#reviewCount {
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: var(--label-text);
 }

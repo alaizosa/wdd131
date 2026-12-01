@@ -21,9 +21,43 @@
         <h1>Product Review</h1>
     </header>
     <main>
+        <form method="get" action="review.html">
+            <label for="productName">Product Name
+                <select name="productName" id="productName" required>
+                    <option value="" disabled selected>Select a Product ...</option>
+                </select>
+            </label>
+            <fieldset>
+                <legend>Overall Rating</legend>
+                <label for="oneStar"><input type="radio" name="rating" id="oneStar" value="oneStar" required> ☆</label>
+                <label for="twoStar"><input type="radio" name="rating" id="twoStar" value="twoStar" required> ☆☆</label>
+                <label for="threeStar"><input type="radio" name="rating" id="threeStar" value="threeStar" required>
+                    ☆☆☆</label>
+                <label for="fourStar"><input type="radio" name="rating" id="fourStar" value="fourStar" required>
+                    ☆☆☆☆</label>
+                <label for="fiveStar"><input type="radio" name="rating" id="fiveStar" value="fiveStar" required>
+                    ☆☆☆☆☆</label>
+            </fieldset>
+            <label for="installDate">Date of Installation<input type="date" name="installDate" id="installDate"
+                    required></label>
+            <fieldset>
+                <legend>Which features did you find useful in the product? <i>(Check all that apply)</i></legend>
+                <label for="durability"><input type="checkbox" name="durability" id="durability" value="yes">
+                    Durability</label>
+                <label for="easeOfUse"><input type="checkbox" name="easeOfUse" id="easeOfUse" value="yes"> Ease of
+                    Use</label>
+                <label for="performance"><input type="checkbox" name="performance" id="performance" value="yes">
+                    Performance</label>
+                <label for="design"><input type="checkbox" name="design" id="design" value="yes"> Design</label>
+            </fieldset>
+            <label for="userReview">Written Review <span>(Optional)</span><textarea name="userReview"
+                    id="userReview"></textarea></label>
+            <label for="userName">Your Name <span>(Optional)</span><input type="text" name="userName" id="userName"></label>
+            <input type="submit" value="Post Review">
+        </form>
     </main>
     <footer>
-        <p>© <span id="currentyear"></span> 💠 Alaister Zosa 💠 Philippines</p>
+        <p>© <span id="currentYear"></span> 💠 Alaister Zosa 💠 Philippines</p>
         <p id="lastModified"></p>
     </footer>
 </body>
