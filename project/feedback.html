@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback | Audhesive</title>
+    <meta name="description"
+        content="Share your beat ideas, choose your favorite starting instrument layer, and submit music production questions on Audhesive.">
+    <meta name="author" content="Alaister Zosa">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Staatliches&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles/styles.css">
+    <script src="scripts/scripts.js" defer></script>
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="site-header">
+        <button id="menu-btn" aria-label="Open Navigation Menu" aria-expanded="false">☰</button>
+        <span class="title">Aud<span class="title-2nd-half">hesive</span></span>
+        <a href="index.html"><img src="images/audhesive-logo.png" alt="Audhesive logo" class="logo"></a>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav id="sideNav" class="sidebar">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="layers.html">Layers</a></li>
+            <li><a href="feedback.html" class="active">Feedback</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="feedback-section">
+            <div class="mixer-intro">
+                <h1>Share Your<br><span class="highlight">Feedback</span></h1>
+                <p>Tell us which instrument layer you enjoyed most or suggest what we should add next.</p>
+            </div>
+
+            <!-- Divider -->
+            <div class="divider"></div>
+
+            <!-- Name -->
+            <form id="feedback-form" class="feedback-form">
+                <div class="form-group">
+                    <label for="user-name">Your Name</label>
+                    <input type="text" id="user-name" name="userName" placeholder="Enter your name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="fav-layer">Favorite Instrument Layer</label>
+                    <select id="fav-layer" name="favLayer" required>
+                        <option value="" disabled selected>Select a layer...</option>
+                        <option value="Drums: Rhythm & Groove">Drums: Rhythm & Groove</option>
+                        <option value="Bass: Low-End & Warmth">Bass: Low-End & Warmth</option>
+                        <option value="Keys: Harmony & Melody">Keys: Harmony & Melody</option>
+                        <option value="Guitar: Chords & Texture">Guitar: Chords & Texture</option>
+                    </select>
+                </div>
+
+                <!-- Radio Buttons for Overall Rating -->
+                <fieldset class="form-fieldset">
+                    <legend>Overall Experience Rating</legend>
+                    <div class="rating-row">
+                        <label><input type="radio" name="rating" value="5" required> ★★★★★ (5)</label>
+                        <label><input type="radio" name="rating" value="4"> ★★★★☆ (4)</label>
+                        <label><input type="radio" name="rating" value="3"> ★★★☆☆ (3)</label>
+                        <label><input type="radio" name="rating" value="2"> ★★☆☆☆ (2)</label>
+                        <label><input type="radio" name="rating" value="1"> ★☆☆☆☆ (1)</label>
+                    </div>
+                </fieldset>
+
+                <!-- Checkboxes for Layers Tested -->
+                <fieldset class="form-fieldset">
+                    <legend>Which layers did you mix? <span class="helper-text">(Check all that apply)</span></legend>
+                    <div class="option-row">
+                        <label><input type="checkbox" name="layersTried" value="Drums"> Drums</label>
+                        <label><input type="checkbox" name="layersTried" value="Bass"> Bass</label>
+                        <label><input type="checkbox" name="layersTried" value="Keys"> Keys</label>
+                        <label><input type="checkbox" name="layersTried" value="Guitar"> Guitar</label>
+                    </div>
+                </fieldset>
+
+                <!-- Comments or Suggestions -->
+                <div class="form-group">
+                    <label for="comments">Comments or Suggestions</label>
+                    <textarea id="comments" name="comments" rows="4"
+                        placeholder="What did you think of the mixer?"></textarea>
+                </div>
+
+                <!-- Submit Button -->
+                <button type="submit" class="cta-btn">Submit Feedback</button>
+            </form>
+
+            <!-- Dynamic Output Area for localStorage -->
+            <div id="feedback-list"></div>
+        </section>
+    </main>
+    <footer>
+        <p>© 2026 <span>Audhesive</span> | Alaister Zosa | <a href="references.html">References</a></p>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layers | Audhesive</title>
+    <meta name="description"
+        content="Learn which instrument layer to start with and how drums, bass, guitar, and piano fit together without complicated music theory.">
+    <meta name="author" content="Alaister Zosa">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Staatliches&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles/styles.css">
+    <script src="scripts/scripts.js" defer></script>
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="site-header">
+        <button id="menu-btn" aria-label="Open Navigation Menu" aria-expanded="false">☰</button>
+        <span class="title">Aud<span class="title-2nd-half">hesive</span></span>
+        <a href="index.html"><img src="images/audhesive-logo.png" alt="Audhesive logo" class="logo"></a>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav id="sideNav" class="sidebar">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="layers.html" class="active">Layers</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="mixer-section">
+            <div class="mixer-intro">
+                <h1>Interactive<br><span class="highlight">Track Mixer</span></h1>
+                <p>Toggle each instrument layer ON or OFF and listen to how they sound together.</p>
+                <button id="master-toggle" class="cta-btn">▶ PLAY ALL</button>
+            </div>
+
+            <div class="divider"></div>
+
+            <div id="mixer-container">
+                <!-- Drums -->
+                <article class="track-row muted">
+                    <audio class="track-audio" src="audio/drums.ogg"></audio>
+                    <div class="track-icon">
+                        <div class="icon-box"><img src="images/drumset.svg" alt="Drums icon" width="30"></div>
+                    </div>
+                    <div class="track-details">
+                        <h2>Rhythm & Groove</h2>
+                        <button class="toggle-btn">OFF</button>
+                    </div>
+                </article>
+
+                <!-- Bass -->
+                <article class="track-row muted">
+                    <audio class="track-audio" src="audio/bass.ogg"></audio>
+                    <div class="track-icon">
+                        <div class="icon-box"><img src="images/bass.svg" alt="Bass icon" width="30"></div>
+                    </div>
+                    <div class="track-details">
+                        <h2>Low-End & Warmth</h2>
+                        <button class="toggle-btn">OFF</button>
+                    </div>
+                </article>
+
+                <!-- Keys -->
+                <article class="track-row muted">
+                    <audio class="track-audio" src="audio/keys.ogg"></audio>
+                    <div class="track-icon">
+                        <div class="icon-box"><img src="images/piano.svg" alt="Piano icon" width="30"></div>
+                    </div>
+                    <div class="track-details">
+                        <h2>Harmony & Melody</h2>
+                        <button class="toggle-btn">OFF</button>
+                    </div>
+                </article>
+
+                <!-- Guitar -->
+                <article class="track-row muted">
+                    <audio class="track-audio" src="audio/guitar.ogg"></audio>
+                    <div class="track-icon">
+                        <div class="icon-box"><img src="images/guitar.svg" alt="Guitar icon" width="30"></div>
+                    </div>
+                    <div class="track-details">
+                        <h2>Chords & Texture</h2>
+                        <button class="toggle-btn">OFF</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 <span>Audhesive</span> | Alaister Zosa | <a href="references.html">References</a></p>
+    </footer>
+</body>
+
+</html>

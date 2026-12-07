@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Audhesive</title>
+    <meta name="description"
+        content="Audhesive helps aspiring music producers craft cohesive beats by layering drums, bass, keys, and guitar with an interactive track mixer.">
+    <meta name="author" content="Alaister Zosa">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Staatliches&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles/styles.css">
+    <script src="scripts/scripts.js" defer></script>
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="site-header">
+        <button id="menu-btn" aria-label="Open Navigation Menu" aria-expanded="false">☰</button>
+        <span class="title">Aud<span class="title-2nd-half">hesive</span></span>
+        <a href="index.html"><img src="images/audhesive-logo.png" alt="Audhesive home" class="logo"></a>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav id="sideNav" class="sidebar">
+        <ul>
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="layers.html">Layers</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <picture>
+                <source srcset="images/hero-desktop.jpg" media="(min-width: 1000px)">
+                <img src="images/hero-mobile.jpg" alt="Beginner music producer workspace">
+            </picture>
+            <div class="hero-content">
+                <h1>Make <span class="highlight">Cohesive</span> Beats<br>From Scratch</h1>
+                <p>Discover how rhythm, texture, and melody fit together without complicated music theory.</p>
+                <a href="layers.html" class="cta-btn">GET STARTED</a>
+            </div>
+        </section>
+
+        <!-- Divider -->
+        <div class="divider"></div>
+
+        <!-- Features -->
+        <section class="features">
+            <!-- Features Introduction -->
+            <div class="features-intro">
+                <h2>Track <span class="highlight">Layering</span> Fundamentals</h2>
+                <p>A typical song consists of four core instruments layered on top of each other—drums, bass, keys, and
+                    guitar—giving each sound its own space so they don't clash. You don't need to be a musical prodigy
+                    to make music—all you need is a willingness to learn and give it a shot!</p>
+            </div>
+
+            <!-- List of Features -->
+            <div class="features-list">
+
+                <!-- Drums -->
+                <article class="feature-item">
+                    <div class="icon-box"><img src="images/drumset.svg" alt="Acoustic drum kit icon" loading="lazy">
+                    </div>
+                    <div>
+                        <h3>Drums</h3>
+                        <p>Layers punchy kicks, crisp snares, sharp hi-hats, and organic toms to set the track's tempo,
+                            adding undeniable groove, rhythm, and energy that drive the entire beat forward.<br>
+                            This is a solid way to start your beat creation and pick up on a groove.</p>
+                    </div>
+                </article>
+
+                <!-- Bass -->
+                <article class="feature-item">
+                    <div class="icon-box"><img src="images/bass.svg" alt="Electric bass guitar icon" loading="lazy">
+                    </div>
+                    <div>
+                        <h3>Bass</h3>
+                        <p>Adds warmth and low-end weight, complementing the kick drum while giving your harmonies the
+                            solid foundation they need for a fuller, richer, and more polished mix.<br>
+                            This is absolutely essential to every track and type of song you make.</p>
+                    </div>
+                </article>
+
+                <!-- Keys -->
+                <article class="feature-item">
+                    <div class="icon-box"><img src="images/piano.svg" alt="Electric keyboard icon" loading="lazy">
+                    </div>
+                    <div>
+                        <h3>Keys</h3>
+                        <p>Builds the song's foundation with rich chords and expressive melodies, giving the track its
+                            emotion and musical direction while filling out the midrange frequencies.<br>
+                            This is the layer that makes up majority of your beat, so don't leave it out!</p>
+                    </div>
+                </article>
+
+                <!-- Guitar -->
+                <article class="feature-item">
+                    <div class="icon-box"><img src="images/guitar.svg" alt="Electric guitar icon" loading="lazy">
+                    </div>
+                    <div>
+                        <h3>Guitar</h3>
+                        <p>Adds rhythmic texture, strumming patterns, or catchy riffs that bring the track to life with
+                            vibrant accents and brightness, taking the entire beat to a whole different level.<br>
+                            This is the secret ingredient for giving a digital beat that natural, human feel!
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>© 2026 <span>Audhesive</span> | Alaister Zosa | <a href="references.html">References</a></p>
+    </footer>
+</body>
+
+</html>
